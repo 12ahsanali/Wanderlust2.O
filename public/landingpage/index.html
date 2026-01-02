@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wandlust - Explore Your World</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- ================loader================= -->
+   <div id="page-loader" class="loader-overlay">
+  <div class="loader-container">
+    <div class="bubble-loader">
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+    </div>
+    <p class="loading-text">Preparing your journey...</p>
+  </div>
+</div>
+<!-- ======================================= -->
+  <div id="canvas-container"></div>
+  
+  <header>
+    <div class="logo">Wanderlust</div>
+  </header>
+  
+  <section id="hero" class="section">
+    <div class="hero-content">
+      <h1>Discover Your Next Adventure</h1>
+      <p>Explore breathtaking destinations, create unforgettable memories, and experience the world like never before with Wanderlust - your perfect travel companion.</p>
+        <a href="#destinations">
+          <button class="cta-button" id="getStarted">Explore</button>
+        </a>
+    </div>
+    <div class="scroll-indicator" onclick="scrollToElement('#destinations')">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+  <section id="destinations" class="section">
+    <h2>Popular Destinations</h2>
+    <p>Explore our handpicked selection of stunning locations from around the world</p>
+    
+    <div class="destinations">
+      <div class="destination-card">
+        <img src="/api/placeholder/400/320" alt="Santorini, Greece">
+        <h3>Santorini, Greece</h3>
+        <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+          <span>(4.8)</span>
+        </div>
+        <p>Experience the breathtaking white-washed buildings, blue domes, and stunning sunsets of this iconic Greek island.</p>
+        <div class="price">From $120/night</div>
+      </div>
+      
+      <div class="destination-card">
+        <img src="/api/placeholder/400/320" alt="Kyoto, Japan">
+        <h3>Cozy Beachfront Cottage</h3>
+        <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <span>(4.9)</span>
+        </div>
+        <p>Immerse yourself in traditional Japanese culture with ancient temples, beautiful gardens, and authentic experiences.</p>
+        <div class="price">From $95/night</div>
+      </div>
+      
+      <div class="destination-card">
+        <img src="/api/placeholder/400/320" alt="Bali, Indonesia">
+        <h3>Mountain Retreat</h3>
+        <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <span>(5.0)</span>
+        </div>
+        <p>Discover paradise with lush rice terraces, spiritual temples, pristine beaches, and vibrant local culture.</p>
+        <div class="price">From $75/night</div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="features" class="section">
+    <h2>Why Choose Wanderlust</h2>
+    <p>We provide the best travel experience with our unique features</p>
+    
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">
+          <i class="fas fa-map-marked-alt"></i>
+        </div>
+        <h3>Curated Experiences</h3>
+        <p>Handpicked destinations and unique experiences tailored to your preferences.</p>
+      </div>
+      
+      <div class="feature">
+        <div class="feature-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>Safe & Secure</h3>
+        <p>Verified hosts, secure payments, and 24/7 customer support for peace of mind.</p>
+      </div>
+      
+      <div class="feature">
+        <div class="feature-icon">
+          <i class="fas fa-dollar-sign"></i>
+        </div>
+        <h3>Best Value</h3>
+        <p>Competitive pricing with no hidden fees and exclusive member discounts.</p>
+      </div>
+      
+      <div class="feature">
+        <div class="feature-icon">
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+        <h3>Easy Booking</h3>
+        <p>Intuitive interface for seamless booking and trip management on any device.</p>
+      </div>
+    </div>
+  </section>
+  
+  <section id="testimonials" class="section">
+    <h2>What Our Travelers Say</h2>
+    <p>Real experiences from our community of adventurers</p>
+    
+    <div class="testimonials">
+      <div class="testimonial">
+        <div class="testimonial-header">
+          <img class="testimonial-avatar" src="/api/placeholder/100/100" alt="Sarah Johnson">
+          <div class="testimonial-author">
+            <h4>Sarah Johnson</h4>
+            <p>Traveled to Bali</p>
+          </div>
+        </div>
+        <p>"Wanderlust made planning my dream vacation to Bali so effortless! The accommodations were exactly as described, and the local experiences they recommended were absolutely incredible. I can't wait to book my next adventure with them!"</p>
+        <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+      </div>
+      
+      <div class="testimonial">
+        <div class="testimonial-header">
+          <img class="testimonial-avatar" src="/api/placeholder/100/100" alt="James Rodriguez">
+          <div class="testimonial-author">
+            <h4>James Rodriguez</h4>
+            <p>Traveled to Japan</p>
+          </div>
+        </div>
+        <p>"As a solo traveler, safety and authenticity are my top priorities. Wandlust delivered on both fronts during my trip to Japan. The cultural experiences and local connections made my journey truly unforgettable."</p>
+        <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+      </div>
+      
+      <div class="testimonial">
+        <div class="testimonial-header">
+          <img class="testimonial-avatar" src="/api/placeholder/100/100" alt="Emma & David">
+          <div class="testimonial-author">
+            <h4>Emma & David</h4>
+            <p>Traveled to Greece</p>
+          </div>
+        </div>
+        <p>"Our honeymoon in Santorini exceeded all expectations! From the stunning private villa with caldera views to the personalized island tour, every detail was perfect. Wanderlust truly understands what makes a memorable vacation."</p>
+        <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+      </div>
+    </div>
+    <form method="GET" action="/listing">
+    <button class="cta-button" style="margin-top: 3rem;" id="getStartedBottom">Begin Your Journey</button>
+  </form>
+  </section>
+  
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Wandlust</h3>
+        <p>We're passionate about connecting travelers with authentic experiences and unforgettable destinations around the world.</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <p><a href="#" class="nav-link">About Us</a></p>
+        <p><a href="#" class="nav-link">How It Works</a></p>
+        <p><a href="#" class="nav-link">Support</a></p>
+        <p><a href="#" class="nav-link">Become a Host</a></p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Connect With Us</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="copyright">
+      &copy; Wandlust. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
+<script src="landingpage.js"></script>

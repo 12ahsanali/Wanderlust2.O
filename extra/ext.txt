@@ -1,0 +1,12 @@
+app.get("/testlisting",async (req,res)=>{
+  let samplelisting =new listing({
+    title:"Rehman flat",
+    description:"this flat is very beautiful and adorable to watch with high confort to live in",
+    price:20000,
+    location:"faizanpur,choaki mall",
+    country:"pakistan"
+  })
+  await samplelisting.save();
+  console.log("sample was saved");
+  res.send("sucessfull testing");
+})

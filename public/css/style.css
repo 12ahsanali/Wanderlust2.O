@@ -1,0 +1,156 @@
+body{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.container{
+    flex: 1;
+}
+/* nave bar*/
+.navbar{
+    height: 5rem;
+    background-color: white;
+}
+.fa-globe {
+    font-size: 2rem;
+}
+.navbar-brand{
+    padding: 20px;
+}
+/* Footer base styling */
+footer {
+    background-color: #ebebee;
+    border-top: 1px solid #dee2e6;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+    color: #6c757d;
+    width: 100%;
+    margin-top: auto; /* Push footer to bottom when space allows */
+}
+
+/* Footer content layout */
+.f-info {
+    display: flex;
+    flex-direction: column;  /* Keep items stacked vertically */
+    align-items: center;
+    gap: 0.8rem;
+    text-align: center;
+    width: 100%;
+}
+
+/* Social icons */
+.f-info-social i {
+    font-size: 1.5rem;
+    margin: 0 0.5rem;
+    color: #6c757d;
+    transition: color 0.3s ease;
+}
+
+.f-info-social i:hover {
+    color: #000;
+}
+
+/* Footer links */
+.f-info-link a {
+    margin: 0 0.6rem;
+    color: #6c757d;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.f-info-link a:hover {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Body and html setup to push footer down */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main content takes remaining space */
+main {
+    flex: 1;
+}
+
+/*card styling*/
+.listing-card{
+    border: none !important;
+    margin-bottom: 2.6rem;
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+.card body{
+    padding: 0 !important;
+}
+.card-text{
+    font-weight: 400;
+    padding: 0%;
+}  
+/*card effect*/
+  .card-img-overlay{
+    opacity: 0;
+  }
+  .card-img-overlay:hover{
+    opacity: 0.25;
+    background-color: white;
+  }
+  /*(CARD)index page anchor tag for show page*/
+.listing-link{
+ text-decoration: none;
+ color: black;
+}
+.listing-link:hover{
+    color: black;
+}
+/*styling on button */
+  .cool-black-button {
+    background-color: #000;           
+    color: white;                     
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  }
+
+  .cool-black-button:hover {
+  background-color: #1a1a1a; 
+  color: #f2f2f2;             
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+/* show ejs page styling*/
+.show-img{
+    height: 50vh;
+}
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+    
+}
+/* show ejs page styling of reviews*/
+.ne-card:hover{
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+.review-delete-btn{
+background-color: #000;           
+    color: white;                     
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}

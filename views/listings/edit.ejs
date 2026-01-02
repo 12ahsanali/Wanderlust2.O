@@ -1,0 +1,99 @@
+<% layout('layouts/boilerplate') %>
+<body>
+  <div class="row">
+    <div class="col-8 offset-2">
+      <h3 style="padding: 20px 20px 20px 0">Edit Listings</h3>
+      <form
+        method="POST"
+        action="/listing/<%= alisting._id %>?_method=PUT"
+        class="needs-validation"
+        novalidate>
+        <div class="mb-3">
+          <label for="title" class="form-label">Title</label>
+          <input
+            type="text"
+            name="list[title]"
+            value="<%= alisting.title %>"
+            class="form-control"
+            required/>
+          <div class="invalid-feedback">Title should be valid</div>
+          <div class="valid-feedback">looks good!</div>
+        </div>
+        <div class="mb-3">
+          <label for="description" class="form-label">Description</label>
+          <textarea name="list[description]" class="form-control" required>
+           <%= alisting.description %> </textarea>
+          <div class="invalid-feedback">Description should be valid</div>
+          <div class="valid-feedback">looks good!</div>
+        </div>
+        <div class="mb-3">
+          <label for="image" class="form-label">image url/link</label>
+          <input
+            type="text"
+            name="list[image]"
+            value="<%= alisting.image %>"
+            class="form-control"
+          />
+        </div>
+          <div class="form-group mb-3">
+  <label for="category">Select Category</label>
+  <select name="list[category]" id="category" class="form-control" required novalidate>
+    <option disabled selected value="">-- Choose a Category --</option>
+    <option value="Trending">Trending</option>
+    <option value="Hotels">Hotels</option>
+    <option value="Budget Rooms">Budget Rooms</option>
+    <option value="Iconic Cities">Iconic Cities</option>
+    <option value="Luxury Places">Luxury Places</option>
+    <option value="Beach Houses">Beach Houses</option>
+    <option value="Desert Camps">Desert Camps</option>
+    <option value="Traditional Homes">Traditional Homes</option>
+    <option value="Lake View">Lake View</option>
+  </select>
+   <div class="invalid-feedback">category should be selected</div>
+      <div class="valid-feedback">looks good!</div>
+</div>
+        <div class="row">
+          <div class="mb-3 col-md-4">
+            <label for="price" class="form-label">price</label>
+            <input
+              type="number"
+              name="list[price]"
+              value="<%= alisting.price %>"
+              class="form-control"
+              required
+            />
+            <div class="invalid-feedback">Price should be valid</div>
+            <div class="valid-feedback">looks good!</div>
+          </div>
+          <div class="mb-3 col-md-8">
+            <label for="country" class="form-label">country</label>
+            <input
+              type="text"
+              name="list[country]"
+              value="<%= alisting.country %>"
+              class="form-control"
+              required
+            />
+            <div class="invalid-feedback">Country name should be valid</div>
+            <div class="valid-feedback">looks good!</div>
+          </div>
+        </div>
+        <div class="mb-3">
+          <label for="location" class="form-label">location</label>
+          <input
+            type="text"
+            name="list[location]"
+            value="<%= alisting.location %>"
+            class="form-control"
+            required
+          />
+          <div class="invalid-feedback">location should be valid</div>
+          <div class="valid-feedback">looks good!</div>
+        </div>
+        <br/>
+        <button class="cool-black-button" type="submit">submit</button>
+      </form>
+      <br/><br/>
+    </div>
+  </div>
+</body>
